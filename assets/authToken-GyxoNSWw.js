@@ -1,1 +1,0 @@
-import{r as e}from"./apiClient-DehWVOjU.js";import{c as t,o as n,s as r,u as i}from"./index-B7S97HJ_.js";async function a(a){return i()===`oidc`?r()?(t()&&await n(),r()):null:a?e(a.role,a.username,a.gcid,a.designation,a.office,a.district):null}export{a as t};
