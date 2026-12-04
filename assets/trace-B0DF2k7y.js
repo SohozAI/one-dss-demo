@@ -1,0 +1,1 @@
+import{kr as e}from"./index-BBHWJLZI.js";var t=e(e=>({byApp:{},push:(t,n,r)=>e(e=>({byApp:{...e.byApp,[t]:[...e.byApp[t]??[],{step:n,events:r.events}]}}))}));export{t};
