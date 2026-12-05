@@ -6,7 +6,7 @@
 
 ## এটি কী
 
-- সমাজসেবা অধিদফতরের ৪০টির বেশি সেবা (ভাতা, প্রতিষ্ঠানে ভর্তি, অনুমোদন, জনবল ব্যবস্থাপনা ইত্যাদি) একটি পোর্টালে।
+- সমাজসেবা অধিদফতরের ৪৩টি সেবা (ভাতা, প্রতিষ্ঠানে ভর্তি, অনুমোদন, জনবল ব্যবস্থাপনা ইত্যাদি) একটি পোর্টালে।
 - কনফিগারেশন-নির্ভর: প্রতিটি সেবার ফরম, যোগ্যতার নিয়ম ও অনুমোদনের ধাপ আলাদা কোড না লিখে তথ্য হিসেবে লেখা হয়।
 - অধিদফতরের ১,০৩৬টি মাঠ-অফিসের তথ্যের ওপর ভিত্তি করে তৈরি।
 - বাংলা প্রথম, সহজ ভাষা, WCAG AA (Web Content Accessibility Guidelines) মান অনুসরণ।
@@ -24,7 +24,7 @@
 
 **Live demo:** https://onedss.services
 
-- 40+ DSS services (allowances, institution admissions, approvals, staff management) in one portal.
+- 43 DSS services (allowances, institution admissions, approvals, staff management) in one portal.
 - Config-driven: each service's forms, eligibility rules and approval steps are defined as data, not custom code.
 - Built on a knowledge base of DSS's 1,036 field offices.
 - Bengali-first, plain language, aiming for WCAG AA accessibility.
