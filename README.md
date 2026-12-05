@@ -14,7 +14,10 @@
 
 ## এই রিপোজিটরিতে কী আছে
 
-আগে ডেমোটি `sohozai.github.io/one-dss-demo` ঠিকানায় চলত। এখন এই রিপোজিটরিতে শুধু সেই পুরোনো ঠিকানা থেকে https://onedss.services-এ পাঠানোর ফাইলগুলো আছে (`index.html`, `404.html`, `sw.js`)। অ্যাপ্লিকেশনের সোর্স কোড এখনো এখানে যুক্ত করা হয়নি।
+- [`packages/form-engine`](packages/form-engine) — ওয়ান-ডিএসএস-এর ফরম ইঞ্জিন: আবেদন ফরম, যোগ্যতার শর্ত ও অগ্রাধিকার স্কোর তথ্য হিসেবে লেখার জন্য একটি আলাদা প্যাকেজ, উদাহরণ ও টেস্টসহ।
+- পুরোনো ডেমো ঠিকানা (`sohozai.github.io/one-dss-demo`) থেকে https://onedss.services-এ পাঠানোর ফাইল (`index.html`, `404.html`, `sw.js`)।
+
+অ্যাপ্লিকেশনের বাকি সোর্স কোড এখনো এখানে যুক্ত করা হয়নি।
 
 ---
 
@@ -30,7 +33,12 @@
 - Bengali-first, plain language, aiming for WCAG AA accessibility.
 - The demo uses mock data only.
 
-**This repository** used to host the demo at `sohozai.github.io/one-dss-demo`. It now contains only the redirect from that old address to https://onedss.services (`index.html`, `404.html`, `sw.js`). The application source code has not been added here yet.
+**This repository contains:**
+
+- [`packages/form-engine`](packages/form-engine) — the ONE-DSS form engine: a standalone package for defining application forms, eligibility rules and priority scoring as data, with an example and tests.
+- The redirect from the old demo address (`sohozai.github.io/one-dss-demo`) to https://onedss.services (`index.html`, `404.html`, `sw.js`).
+
+The rest of the application source has not been added here yet.
 
 ## লাইসেন্স / License
 
